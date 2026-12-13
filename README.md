@@ -16,6 +16,8 @@ A local OCR benchmark built to choose a reader for photographed archive pages. I
 <td><img src="figures/speed_accuracy.png" alt="Speed vs accuracy"></td>
 </tr></table>
 
+*Source code is kept private and is available on request.*
+
 ## Pipeline
 
 1. **Generate** seeded synthetic letters, invoices and tables with dates, amounts and document numbers; write ground truth as JSON; print the first 60 pages as PDF for a photographed set.
